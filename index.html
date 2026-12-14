@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f7fb" />
+  <meta name="description" content="A simple, responsive school grade dashboard starter." />
+  <title>My grades | Northstar School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview"><span class="brand-mark">N</span><span>northstar<small>STUDENT PORTAL</small></span></a>
+      <p class="nav-label">LEARNING</p>
+      <nav><a href="#overview"><span>⌂</span> Overview</a><a class="selected" href="#grades" aria-current="page"><span>▤</span> My grades</a><a href="#assignments"><span>✓</span> Assignments <b>3</b></a><a href="#schedule"><span>▦</span> Schedule</a></nav>
+      <div class="sidebar-bottom"><div class="help"><strong>Need a hand?</strong><p>Contact your school office for help with your account.</p><a href="mailto:office@example.edu">Contact school →</a></div><div class="profile"><span class="avatar">JD</span><span><strong>Jamie Doe</strong><small>Grade 10 · Student</small></span></div></div>
+    </aside>
+    <main id="overview">
+      <header class="topbar"><div class="crumb">Student portal <span>/</span> <strong>My grades</strong></div><div class="school-year">2025–2026 <span class="avatar mini">JD</span></div></header>
+      <section class="heading" id="grades"><div><p class="eyebrow">YOUR PROGRESS, AT A GLANCE</p><h1>My grades</h1><p class="subhead">Keep up with your progress across all your classes.</p></div><label class="term-label"><span class="sr-only">Grading period</span><select id="term"><option value="fall">Fall semester · 2025</option><option value="spring">Spring semester · 2025</option></select></label></section>
+      <section class="summary" aria-label="Grade summary"><article class="card average"><span>Overall average</span><strong id="average">88.4%</strong><small><b>↗ 2.4%</b> vs. last term</small></article><article class="card"><span>Classes</span><strong id="class-count">6</strong><small>This semester</small></article><article class="card"><span>Assignments graded</span><strong id="graded">24 <i>/ 28</i></strong><small>4 still being graded</small></article><article class="card"><span>Best subject</span><strong class="best" id="best">Biology</strong><small id="best-grade">A · 94%</small></article></section>
+      <section class="columns"><div class="panel grade-panel"><div class="panel-title"><div><h2>Class grades</h2><p>Your latest marks by subject</p></div><button id="clear-search" class="link-button" type="button">View all →</button></div><div class="table-scroll"><table><thead><tr><th>SUBJECT</th><th>TEACHER</th><th>GRADE</th><th>PROGRESS</th></tr></thead><tbody id="grade-rows"></tbody></table></div><p id="empty" class="empty" hidden>No classes match your search.</p><div class="table-bottom"><span id="result-count">Showing 6 classes</span><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a class" aria-label="Find a class" /></label></div></div>
+        <aside class="right"><section class="panel assignments" id="assignments"><div class="panel-title"><div><h2>Recent assignments</h2><p>What's been happening</p></div></div><div id="assignment-list"></div><a class="all-link" href="#assignments">See all assignments →</a></section><section class="tip"><span>✳</span><p class="eyebrow">A LITTLE REMINDER</p><h2>Progress is a journey.</h2><p>Every assignment is a chance to learn something new. Keep showing up!</p></section></aside>
+      </section>
+      <footer>Northstar School · Student Portal <span>Questions about a grade? Contact your teacher.</span></footer>
+    </main>
+  </div>
+</body>
+</html>
